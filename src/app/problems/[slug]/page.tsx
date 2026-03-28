@@ -40,7 +40,7 @@ export default function WorkspacePage({ params }: Props) {
     );
   }
 
-  async function callRoastAPI(trigger: 'wrong' | 'suboptimal' | 'paywall', count: number) {
+  async function callRoastAPI(trigger: 'wrong' | 'suboptimal' | 'correct' | 'paywall', count: number) {
     setIsLoading(true);
     setRoastMessage(null);
     try {
